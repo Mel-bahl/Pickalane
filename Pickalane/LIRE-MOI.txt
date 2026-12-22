@@ -1,0 +1,67 @@
+PRIORITÉ
+Le code de la route en jeu • France • Édition du 22 décembre 2026
+
+POUR JOUER OU FAIRE ESSAYER LE JEU
+
+Envoyez uniquement Priorite-France.html à vos testeurs. Il contient les illustrations, les polices, les sons et les exercices. Téléchargez-le puis ouvrez-le dans un navigateur récent avec JavaScript activé. Si la messagerie affiche une page vide, enregistrez d’abord la pièce jointe. Certains téléphones ne permettent pas d’exécuter un jeu depuis le lecteur de fichiers. Utilisez alors la version hébergée.
+
+Ne jouez jamais en conduisant. Ce jeu d’entraînement indépendant concerne la conduite d’une voiture légère en France. Il simplifie des situations et ne délivre ni qualification ni autorisation de conduire. Les résultats servent à vous orienter. Ils ne prédisent pas le résultat de l’examen.
+
+PREMIÈRE PARTIE
+
+1. Choisissez Apprendre. Observez la scène en mouvement. À la pause, repérez les personnes, les panneaux et les marquages. Prévoyez ce que chaque usager pourrait faire. Décidez, puis vérifiez ce qui se passe. Touchez un panneau pour ouvrir sa fiche. Balayez vers le haut ou vers le bas pour changer de situation.
+
+2. Entraînez-vous sur cinq situations. Le mode Guidé vous fait d’abord chercher deux indices. Entraînement vous laisse décider seul. Fiches donne accès aux explications. Quiz garde les corrections jusqu’au bilan. Depuis Parcours, cherchez un thème, revenez sur les erreurs ou ouvrez les ateliers Panneaux et Vitesses.
+
+3. Passez au volant depuis le bilan ou le bouton Jouer. La grille près de Jouer permet d’ouvrir directement chacun des 20 niveaux. Les cinq premiers exercices préparent le trajet complet de la gare. Viennent ensuite les rues partagées, les transports collectifs, les travaux et les conditions difficiles. Lancez une mission avec les conseils puis retentez-la en autonomie.
+
+4. Le volant suit le tracé. Maintenez ↑ pour accélérer et ↓ ou la barre d’espace pour freiner. Une pression sur ← ou → commande le clignotant. Une deuxième pression du même côté l’éteint. Sur mobile, maintenez les pédales et touchez les clignotants à l’écran. P ouvre la pause, M règle le son et V ouvre la caméra. Le suivi tourne avec la voiture. La vue fixe permet de garder ses repères. Touchez le compteur de limitation, les panneaux et les marquages pour les étudier.
+
+5. Le jeu peut ralentir la voiture mais il vous revient de l’arrêter. Freinez avant la ligne et restez à l’arrêt jusqu’à ce que le passage soit possible. Pour stationner dans les derniers niveaux, signalez le déport, entrez dans la place puis arrêtez-vous au centre du rectangle vert. En cas d’erreur, regardez le ralenti, lisez la règle et réessayez.
+
+LES REPÈRES DE PROGRESSION
+
+• 250 décisions en 50 niveaux et 14 thèmes. L’atelier Panneaux comprend 40 signaux. Les séries comprennent notamment 5, 10, 40 et 250 questions. Le test mixte de 40 propose une seule réponse correcte à chaque question, dans un format distinct de l’épreuve officielle.
+• 20 niveaux de conduite et 60 étoiles. La première récompense l’arrivée, la deuxième la sécurité, la troisième la réussite en autonomie sans reprise ni aide consultée pendant la conduite. Le bilan sur 100 distingue anticipation, priorités et feux, clignotants, allure et sécurité. Le temps ne rapporte aucun point.
+• Les traits bleus, la cible verte, le seuil de 15 km/h sur le coussin, les délais de clignotant et les tolérances de positionnement sont propres au jeu. Les distances, vitesses, freinages, réactions des autres usagers et fenêtres de circulation sont simplifiés. Le jeu ne simule pas le regard, tous les angles morts, les contrôles physiques ou toutes les exceptions du droit.
+
+SAUVEGARDE ET QUESTIONS
+
+Les trois profils numérotés d’un même navigateur sont accessibles à tous ses utilisateurs. Choisissez Réglages, puis Joueurs. La progression, les réglages, les fiches et le trajet sont conservés localement. Un seul trajet à reprendre par profil. La reprise se fait au début d’une étape. Le ralenti est temporaire. Pour effacer un profil, choisissez-le puis utilisez Effacer ce profil et confirmez. La navigation privée, un déplacement du fichier ou l’effacement des données du navigateur peuvent faire perdre la progression. Aucun compte de jeu, serveur de scores ou suivi publicitaire.
+
+Sur le Web et dans le fichier autonome, la rubrique Chat des scènes ou Question sur le trajet prépare le contexte réel de la partie. Ajoutez votre question, vérifiez le texte, copiez-le puis collez-le vous-même dans ChatGPT. Aucun envoi automatique. N’ajoutez pas de données personnelles. Le compte, les éventuels frais et les limites du service utilisé s’appliquent. Vérifiez la réponse à partir des sources, surtout avant de prendre une décision de sécurité.
+
+Le dossier Ordinateur propose une option de chat direct pour les scènes d’apprentissage sur un ordinateur personnel, avec un lanceur local et un compte compatible. Lire son Mode-emploi.txt. Ne publiez pas ce dossier sur un site.
+
+INSTALLER LE JEU SUR UN SITE DE TEST
+
+Copiez uniquement le contenu de Site-installable dans son propre répertoire sur un hébergement HTTPS. Servez le manifeste au format application/manifest+json et le service worker en JavaScript. Le chemin de base est relatif. Activez le JavaScript intégré, les images et polices locales ou data, les documents intégrés de même origine et l’audio dans la configuration du site. N’ajoutez pas de clés au client.
+
+Après un premier chargement en ligne, les navigateurs compatibles peuvent proposer « Installer » ou « Sur l’écran d’accueil ». Le cache permet de retrouver le jeu hors connexion après installation du service worker. Les liens externes nécessitent Internet. Pour une nouvelle édition, mettez à jour l’identifiant de version dans sw.js et testez la mise à jour après fermeture des onglets. Gardez le cache hors de tout espace contenant des données privées ou soumises à authentification.
+
+AVANT UNE OUVERTURE AU PUBLIC
+
+Cette édition est prévue pour l’essai privé. Les mentions dépendent de la personne ou de l’organisation qui exploite le service. Complétez et validez les informations de votre diffusion. Rien dans le jeu n’atteste une homologation.
+
+• Dans Site-installable/editeur.js, renseignez le texte validé de la rubrique Réglages → Règles et confidentialité. Indiquez selon le statut de l’éditeur son identité ou sa dénomination, ses coordonnées, les informations d’immatriculation et de société applicables, le responsable de publication, l’hébergeur et ses coordonnées. Vérifiez les règles spécifiques à l’activité et au public. Mettez ces mentions à disposition sur une page indépendante si nécessaire.
+• Faites préciser les traitements réels de l’hébergeur, les journaux de connexion, les destinataires, les finalités, les durées, les bases légales et le moyen de contacter le responsable pour exercer ses droits. Le jeu n’ajoute ni régie publicitaire ni outil d’analyse. Vérifiez la nécessité de chaque accès au terminal. Si des services facultatifs nécessitent un consentement, recueillez-le avant leur activation et prévoyez le retrait. Examinez séparément l’usage par des mineurs et les services tiers.
+• Faites relire les règles et les corrections par un enseignant de la conduite et vérifiez les textes consolidés à la date de diffusion. Testez au minimum les commandes tactiles, le clavier, le zoom, le contraste, le son coupé, les sauvegardes, les ralentis et le fonctionnement hors ligne sur les appareils visés. Prévoyez une solution accessible pour les scènes qui reposent sur le repérage visuel et un moyen de signaler une erreur.
+• Avant une diffusion commerciale, vérifiez le nom du jeu, les droits sur les contenus, les conditions d’utilisation et les obligations propres à votre audience. Conservez la licence DM Sans. L’illustration d’accueil a été générée avec une IA. Les sons du jeu sont synthétisés. Aucun partenariat avec les services publics n’est revendiqué.
+
+REPÈRES OFFICIELS
+
+Les corrections et fiches renvoient notamment aux articles applicables. Pour la version en vigueur, consultez le Code de la route sur Légifrance.
+https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074228/
+
+Examen du code de la route
+https://www.service-public.gouv.fr/particuliers/vosdroits/F33694
+
+Limitations de vitesse
+https://www.service-public.gouv.fr/particuliers/vosdroits/F19460
+
+Mentions obligatoires sur le site internet d’une entreprise
+https://entreprendre.service-public.gouv.fr/vosdroits/F37351
+
+CNIL • Cookies et autres traceurs
+https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/que-dit-la-loi
+
